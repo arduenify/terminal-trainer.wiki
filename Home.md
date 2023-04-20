@@ -4,11 +4,11 @@ Welcome to my wiki! Prepare yourself for extensive documentation...
 
 ## Table of Contents
 
-1. [Terminal Trainer](./README.md)  
-   * [1.1 Overview](#11-overview)  
-   * [1.2 Purpose and Target Audience](#12-purpose-and-target-audience)  
-   * [1.3 Core Features](#13-core-features)
-2. [User Stories](./documentation/User_Stories.md#2-user-stories)  
+1. [Terminal Trainer](https://github.com/AdamScoggins/terminal-trainer)  
+   * [1.1 Overview](https://github.com/AdamScoggins/terminal-trainer#11-overview)  
+   * [1.2 Purpose and Target Audience](https://github.com/AdamScoggins/terminal-trainer#12-purpose-and-target-audience)  
+   * [1.3 Core Features](https://github.com/AdamScoggins/terminal-trainer#13-core-features)
+2. [User Stories](User_Stories#2-user-stories)  
    * [2.1 New Learners](./documentation/User_Stories.md/#21-new-learners-unauthenticated-users)  
    * [2.2 Authenticated Users](./documentation/User_Stories.md/#22-authenticated-users)  
    * [2.3 Administrators](./documentation/User_Stories.md/#23-administrators)  
