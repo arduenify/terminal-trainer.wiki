@@ -22,6 +22,8 @@ Welcome to my wiki! Prepare yourself for extensive documentation...
        * [4.1.2 Exercises](4.-Components-And-Data-Models#412-exercises)  
        * [4.1.3 User Progress](4.-Components-And-Data-Models#413-user-progress)  
        * [4.1.4 Badges](4.-Components-And-Data-Models#414-badges)  
+       * [4.1.5 Hints](4.-Components-And-Data-Models#415-hints)
+       * [4.1.6 Categories](4.-Components-And-Data-Models#415-categories)
    * [4.2 Data Models and Relationships](4.-Components-And-Data-Models#42-data-models-and-relationships)  
 5. [Restful API Routes and WebSocket Events](5.-Routes-&-WebSocket-Events)  
    * [5.1 User Routes](5.-Routes-&-WebSocket-Events#51-user-routes)  
