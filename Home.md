@@ -48,6 +48,8 @@ Welcome to my wiki! Prepare yourself for extensive documentation...
        * [7.6.1 Buttons](7.-Frontend-Styling#761-buttons)
        * [7.6.2 Navigation bars](7.-Frontend-Styling#762-navigation-bars)
        * [7.6.3 Modals](7.-Frontend-Styling#763-modals)
+   * [7.7 Wireframes](7.-Frontend-Styling#77-wireframes)
+       * [7.7.1 Index Page](7.-Frontend-Styling#771-index-page)
 8. [Customization & Accessibility](8.-Accessibility)
    * [8.1 Keyboard Navigation](8.-Accessibility#81-keyboard-navigation)
    * [8.2 ARIA Support](8.-Accessibility#82-aria-support)
